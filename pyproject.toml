@@ -1,0 +1,14 @@
+[project]
+name = "excel-2-json"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.3.4",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.3",
+    "python-dateutil>=2.9.0.post0",
+    "xlrd>=2.0.2",
+    "xlsxwriter>=3.2.9",
+]
