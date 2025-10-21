@@ -1,0 +1,71 @@
+{
+  "table_analysis": {
+    "table_type": "employee",
+    "table_title": "员工信息汇总表",
+    "description": "这是一个员工基本信息表，用于记录员工的姓名、年龄、所在城市和薪资信息，并包含薪资统计计算",
+    "confidence": 0.98,
+    "structure": {
+      "has_header": true,
+      "header_row": 1,
+      "has_merged_cells": true,
+      "has_formulas": true,
+      "has_statistics": true,
+      "data_start_row": 2,
+      "estimated_data_rows": 4
+    },
+    "columns": [
+      "姓名",
+      "年龄",
+      "城市",
+      "薪资"
+    ],
+    "key_observations": [
+      "第7行为合并单元格的表格标题'员工信息汇总表'",
+      "第6行包含公式计算的平均薪资(=AVERAGE(D2:D5))",
+      "表格包含4名员工的基本信息和薪资数据",
+      "薪资数据从8000到18000不等，平均薪资为13250"
+    ]
+  },
+  "extracted_data": {
+    "headers": [
+      "姓名",
+      "年龄",
+      "城市",
+      "薪资"
+    ],
+    "data_rows": [
+      {
+        "姓名": "张三",
+        "年龄": 25,
+        "城市": "北京",
+        "薪资": 8000
+      },
+      {
+        "姓名": "李四",
+        "年龄": 30,
+        "城市": "上海",
+        "薪资": 12000
+      },
+      {
+        "姓名": "王五",
+        "年龄": 28,
+        "城市": "深圳",
+        "薪资": 15000
+      },
+      {
+        "姓名": "赵六",
+        "年龄": 35,
+        "城市": "广州",
+        "薪资": 18000
+      }
+    ],
+    "statistics": {
+      "平均薪资": 13250
+    },
+    "extraction_info": {
+      "total_rows_extracted": 4,
+      "total_columns": 4,
+      "statistics_count": 1
+    }
+  }
+}
