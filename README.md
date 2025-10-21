@@ -235,10 +235,16 @@ python test_examples.py example
 
 ## 注意事项
 
-1. **复杂公式**: 某些复杂的Excel公式可能无法完全计算，建议在Excel中先计算好再转换
-2. **大文件处理**: 对于非常大的Excel文件，建议分批处理
-3. **编码问题**: 确保Excel文件使用UTF-8编码，避免中文乱码
-4. **内存使用**: 处理大文件时注意内存使用情况
+1. **🔥 Excel公式计算**: **这是最重要的问题！**
+   - 如果JSON中公式的 `calculated_value` 为 `null`，说明Excel文件中的公式没有被计算
+   - **解决方法**: 在Excel中打开文件，按 `F9` 重新计算，然后保存
+   - **自动解决**: 运行 `python fix_excel_formulas.py your_file.xlsx`
+   - **详细指南**: 参见 `FORMULA_CALCULATION_GUIDE.md`
+
+2. **复杂公式**: 某些复杂的Excel公式可能无法完全计算，建议在Excel中先计算好再转换
+3. **大文件处理**: 对于非常大的Excel文件，建议分批处理
+4. **编码问题**: 确保Excel文件使用UTF-8编码，避免中文乱码
+5. **内存使用**: 处理大文件时注意内存使用情况
 
 ## 扩展和定制
 

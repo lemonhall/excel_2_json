@@ -1,7 +1,7 @@
 {
   "file_info": {
     "filename": "test_data.xlsx",
-    "conversion_time": "2025-10-22T00:36:05.340250",
+    "conversion_time": "2025-10-22T00:46:29.408463",
     "total_sheets": 1
   },
   "sheets": {
@@ -152,7 +152,7 @@
           "D": {
             "value": {
               "formula": "=AVERAGE(D2:D5)",
-              "calculated_value": null,
+              "calculated_value": 13250,
               "is_formula": true
             },
             "coordinate": "D6",

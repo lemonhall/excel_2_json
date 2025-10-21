@@ -11,6 +11,15 @@
 
 ### 🚀 快速使用
 
+#### 🔥 重要：处理包含公式的Excel文件
+```bash
+# 如果Excel文件包含公式，先修复公式计算
+python fix_excel_formulas.py your_file.xlsx
+
+# 诊断公式状态
+python diagnose_formulas.py
+```
+
 #### 1. 命令行使用（推荐）
 ```bash
 # 分析Excel文件结构
