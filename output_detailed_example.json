@@ -1,0 +1,1311 @@
+{
+  "file_info": {
+    "filename": "example_complex.xlsx",
+    "conversion_time": "2025-10-22T00:34:19.699692",
+    "total_sheets": 3
+  },
+  "sheets": {
+    "销售数据": {
+      "worksheet_name": "销售数据",
+      "dimensions": {
+        "max_row": 8,
+        "max_column": 6
+      },
+      "data": {
+        "row_1": {
+          "A": {
+            "value": "2024年销售业绩报告",
+            "coordinate": "A1",
+            "data_type": "str",
+            "is_merged": true,
+            "main_cell": "1_1",
+            "merge_range": "A1:F1",
+            "row_span": 1,
+            "col_span": 6,
+            "number_format": "General"
+          },
+          "B": {
+            "value": "2024年销售业绩报告",
+            "coordinate": "B1",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "1_1",
+            "merge_range": "A1:F1",
+            "row_span": 1,
+            "col_span": 6,
+            "number_format": "General"
+          },
+          "C": {
+            "value": "2024年销售业绩报告",
+            "coordinate": "C1",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "1_1",
+            "merge_range": "A1:F1",
+            "row_span": 1,
+            "col_span": 6,
+            "number_format": "General"
+          },
+          "D": {
+            "value": "2024年销售业绩报告",
+            "coordinate": "D1",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "1_1",
+            "merge_range": "A1:F1",
+            "row_span": 1,
+            "col_span": 6,
+            "number_format": "General"
+          },
+          "E": {
+            "value": "2024年销售业绩报告",
+            "coordinate": "E1",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "1_1",
+            "merge_range": "A1:F1",
+            "row_span": 1,
+            "col_span": 6,
+            "number_format": "General"
+          },
+          "F": {
+            "value": "2024年销售业绩报告",
+            "coordinate": "F1",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "1_1",
+            "merge_range": "A1:F1",
+            "row_span": 1,
+            "col_span": 6,
+            "number_format": "General"
+          }
+        },
+        "row_2": {
+          "A": {
+            "value": "产品信息",
+            "coordinate": "A2",
+            "data_type": "str",
+            "is_merged": true,
+            "main_cell": "2_1",
+            "merge_range": "A2:C2",
+            "row_span": 1,
+            "col_span": 3,
+            "number_format": "General"
+          },
+          "B": {
+            "value": "产品信息",
+            "coordinate": "B2",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "2_1",
+            "merge_range": "A2:C2",
+            "row_span": 1,
+            "col_span": 3,
+            "number_format": "General"
+          },
+          "C": {
+            "value": "产品信息",
+            "coordinate": "C2",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "2_1",
+            "merge_range": "A2:C2",
+            "row_span": 1,
+            "col_span": 3,
+            "number_format": "General"
+          },
+          "D": {
+            "value": "销售数据",
+            "coordinate": "D2",
+            "data_type": "str",
+            "is_merged": true,
+            "main_cell": "2_4",
+            "merge_range": "D2:F2",
+            "row_span": 1,
+            "col_span": 3,
+            "number_format": "General"
+          },
+          "E": {
+            "value": "销售数据",
+            "coordinate": "E2",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "2_4",
+            "merge_range": "D2:F2",
+            "row_span": 1,
+            "col_span": 3,
+            "number_format": "General"
+          },
+          "F": {
+            "value": "销售数据",
+            "coordinate": "F2",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "2_4",
+            "merge_range": "D2:F2",
+            "row_span": 1,
+            "col_span": 3,
+            "number_format": "General"
+          }
+        },
+        "row_3": {
+          "A": {
+            "value": "产品名称",
+            "coordinate": "A3",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": "类别",
+            "coordinate": "B3",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "C": {
+            "value": "单价",
+            "coordinate": "C3",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "D": {
+            "value": "销量",
+            "coordinate": "D3",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "E": {
+            "value": "金额",
+            "coordinate": "E3",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "F": {
+            "value": "增长率",
+            "coordinate": "F3",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        },
+        "row_4": {
+          "A": {
+            "value": "iPhone 15",
+            "coordinate": "A4",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": "手机",
+            "coordinate": "B4",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "C": {
+            "value": 6999,
+            "coordinate": "C4",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "D": {
+            "value": 1200,
+            "coordinate": "D4",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "E": {
+            "value": {
+              "formula": "=C4*D4",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "E4",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "F": {
+            "value": {
+              "formula": "=E4/100000",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "F4",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        },
+        "row_5": {
+          "A": {
+            "value": "MacBook Pro",
+            "coordinate": "A5",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": "电脑",
+            "coordinate": "B5",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "C": {
+            "value": 12999,
+            "coordinate": "C5",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "D": {
+            "value": 800,
+            "coordinate": "D5",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "E": {
+            "value": {
+              "formula": "=C5*D5",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "E5",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "F": {
+            "value": {
+              "formula": "=E5/100000",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "F5",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        },
+        "row_6": {
+          "A": {
+            "value": "iPad Air",
+            "coordinate": "A6",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": "平板",
+            "coordinate": "B6",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "C": {
+            "value": 4599,
+            "coordinate": "C6",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "D": {
+            "value": 1500,
+            "coordinate": "D6",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "E": {
+            "value": {
+              "formula": "=C6*D6",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "E6",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "F": {
+            "value": {
+              "formula": "=E6/100000",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "F6",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        },
+        "row_7": {
+          "A": {
+            "value": "AirPods Pro",
+            "coordinate": "A7",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": "耳机",
+            "coordinate": "B7",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "C": {
+            "value": 1999,
+            "coordinate": "C7",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "D": {
+            "value": 2000,
+            "coordinate": "D7",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "E": {
+            "value": {
+              "formula": "=C7*D7",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "E7",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "F": {
+            "value": {
+              "formula": "=E7/100000",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "F7",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        },
+        "row_8": {
+          "A": {
+            "value": "总计",
+            "coordinate": "A8",
+            "data_type": "str",
+            "is_merged": true,
+            "main_cell": "8_1",
+            "merge_range": "A8:D8",
+            "row_span": 1,
+            "col_span": 4,
+            "number_format": "General"
+          },
+          "B": {
+            "value": "总计",
+            "coordinate": "B8",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "8_1",
+            "merge_range": "A8:D8",
+            "row_span": 1,
+            "col_span": 4,
+            "number_format": "General"
+          },
+          "C": {
+            "value": "总计",
+            "coordinate": "C8",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "8_1",
+            "merge_range": "A8:D8",
+            "row_span": 1,
+            "col_span": 4,
+            "number_format": "General"
+          },
+          "D": {
+            "value": "总计",
+            "coordinate": "D8",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "8_1",
+            "merge_range": "A8:D8",
+            "row_span": 1,
+            "col_span": 4,
+            "number_format": "General"
+          },
+          "E": {
+            "value": {
+              "formula": "=SUM(E4:E7)",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "E8",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "F": {
+            "value": {
+              "formula": "=AVERAGE(F4:F7)",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "F8",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        }
+      },
+      "merged_cells": {
+        "2_4": {
+          "value": "销售数据",
+          "is_merged": true,
+          "main_cell": "2_4",
+          "merge_range": "D2:F2",
+          "row_span": 1,
+          "col_span": 3
+        },
+        "2_5": {
+          "value": "销售数据",
+          "is_merged": true,
+          "main_cell": "2_4",
+          "merge_range": "D2:F2",
+          "row_span": 1,
+          "col_span": 3
+        },
+        "2_6": {
+          "value": "销售数据",
+          "is_merged": true,
+          "main_cell": "2_4",
+          "merge_range": "D2:F2",
+          "row_span": 1,
+          "col_span": 3
+        },
+        "8_1": {
+          "value": "总计",
+          "is_merged": true,
+          "main_cell": "8_1",
+          "merge_range": "A8:D8",
+          "row_span": 1,
+          "col_span": 4
+        },
+        "8_2": {
+          "value": "总计",
+          "is_merged": true,
+          "main_cell": "8_1",
+          "merge_range": "A8:D8",
+          "row_span": 1,
+          "col_span": 4
+        },
+        "8_3": {
+          "value": "总计",
+          "is_merged": true,
+          "main_cell": "8_1",
+          "merge_range": "A8:D8",
+          "row_span": 1,
+          "col_span": 4
+        },
+        "8_4": {
+          "value": "总计",
+          "is_merged": true,
+          "main_cell": "8_1",
+          "merge_range": "A8:D8",
+          "row_span": 1,
+          "col_span": 4
+        },
+        "1_1": {
+          "value": "2024年销售业绩报告",
+          "is_merged": true,
+          "main_cell": "1_1",
+          "merge_range": "A1:F1",
+          "row_span": 1,
+          "col_span": 6
+        },
+        "1_2": {
+          "value": "2024年销售业绩报告",
+          "is_merged": true,
+          "main_cell": "1_1",
+          "merge_range": "A1:F1",
+          "row_span": 1,
+          "col_span": 6
+        },
+        "1_3": {
+          "value": "2024年销售业绩报告",
+          "is_merged": true,
+          "main_cell": "1_1",
+          "merge_range": "A1:F1",
+          "row_span": 1,
+          "col_span": 6
+        },
+        "1_4": {
+          "value": "2024年销售业绩报告",
+          "is_merged": true,
+          "main_cell": "1_1",
+          "merge_range": "A1:F1",
+          "row_span": 1,
+          "col_span": 6
+        },
+        "1_5": {
+          "value": "2024年销售业绩报告",
+          "is_merged": true,
+          "main_cell": "1_1",
+          "merge_range": "A1:F1",
+          "row_span": 1,
+          "col_span": 6
+        },
+        "1_6": {
+          "value": "2024年销售业绩报告",
+          "is_merged": true,
+          "main_cell": "1_1",
+          "merge_range": "A1:F1",
+          "row_span": 1,
+          "col_span": 6
+        },
+        "2_1": {
+          "value": "产品信息",
+          "is_merged": true,
+          "main_cell": "2_1",
+          "merge_range": "A2:C2",
+          "row_span": 1,
+          "col_span": 3
+        },
+        "2_2": {
+          "value": "产品信息",
+          "is_merged": true,
+          "main_cell": "2_1",
+          "merge_range": "A2:C2",
+          "row_span": 1,
+          "col_span": 3
+        },
+        "2_3": {
+          "value": "产品信息",
+          "is_merged": true,
+          "main_cell": "2_1",
+          "merge_range": "A2:C2",
+          "row_span": 1,
+          "col_span": 3
+        }
+      },
+      "metadata": {
+        "has_formulas": true,
+        "has_merged_cells": true,
+        "total_cells": 48,
+        "non_empty_cells": 48
+      }
+    },
+    "员工信息": {
+      "worksheet_name": "员工信息",
+      "dimensions": {
+        "max_row": 12,
+        "max_column": 5
+      },
+      "data": {
+        "row_1": {
+          "A": {
+            "value": "公司员工信息统计",
+            "coordinate": "A1",
+            "data_type": "str",
+            "is_merged": true,
+            "main_cell": "1_1",
+            "merge_range": "A1:E1",
+            "row_span": 1,
+            "col_span": 5,
+            "number_format": "General"
+          },
+          "B": {
+            "value": "公司员工信息统计",
+            "coordinate": "B1",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "1_1",
+            "merge_range": "A1:E1",
+            "row_span": 1,
+            "col_span": 5,
+            "number_format": "General"
+          },
+          "C": {
+            "value": "公司员工信息统计",
+            "coordinate": "C1",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "1_1",
+            "merge_range": "A1:E1",
+            "row_span": 1,
+            "col_span": 5,
+            "number_format": "General"
+          },
+          "D": {
+            "value": "公司员工信息统计",
+            "coordinate": "D1",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "1_1",
+            "merge_range": "A1:E1",
+            "row_span": 1,
+            "col_span": 5,
+            "number_format": "General"
+          },
+          "E": {
+            "value": "公司员工信息统计",
+            "coordinate": "E1",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "1_1",
+            "merge_range": "A1:E1",
+            "row_span": 1,
+            "col_span": 5,
+            "number_format": "General"
+          }
+        },
+        "row_2": {
+          "A": {
+            "value": "基本信息",
+            "coordinate": "A2",
+            "data_type": "str",
+            "is_merged": true,
+            "main_cell": "2_1",
+            "merge_range": "A2:B2",
+            "row_span": 1,
+            "col_span": 2,
+            "number_format": "General"
+          },
+          "B": {
+            "value": "基本信息",
+            "coordinate": "B2",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "2_1",
+            "merge_range": "A2:B2",
+            "row_span": 1,
+            "col_span": 2,
+            "number_format": "General"
+          },
+          "C": {
+            "value": "职位信息",
+            "coordinate": "C2",
+            "data_type": "str",
+            "is_merged": true,
+            "main_cell": "2_3",
+            "merge_range": "C2:D2",
+            "row_span": 1,
+            "col_span": 2,
+            "number_format": "General"
+          },
+          "D": {
+            "value": "职位信息",
+            "coordinate": "D2",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "2_3",
+            "merge_range": "C2:D2",
+            "row_span": 1,
+            "col_span": 2,
+            "number_format": "General"
+          },
+          "E": {
+            "value": "薪资",
+            "coordinate": "E2",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        },
+        "row_3": {
+          "A": {
+            "value": "姓名",
+            "coordinate": "A3",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": "年龄",
+            "coordinate": "B3",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "C": {
+            "value": "部门",
+            "coordinate": "C3",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "D": {
+            "value": "职位",
+            "coordinate": "D3",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "E": {
+            "value": "月薪",
+            "coordinate": "E3",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        },
+        "row_4": {
+          "A": {
+            "value": "张三",
+            "coordinate": "A4",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": 28,
+            "coordinate": "B4",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "C": {
+            "value": "技术部",
+            "coordinate": "C4",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "D": {
+            "value": "高级工程师",
+            "coordinate": "D4",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "E": {
+            "value": 15000,
+            "coordinate": "E4",
+            "data_type": "int",
+            "number_format": "General"
+          }
+        },
+        "row_5": {
+          "A": {
+            "value": "李四",
+            "coordinate": "A5",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": 32,
+            "coordinate": "B5",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "C": {
+            "value": "技术部",
+            "coordinate": "C5",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "D": {
+            "value": "架构师",
+            "coordinate": "D5",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "E": {
+            "value": 25000,
+            "coordinate": "E5",
+            "data_type": "int",
+            "number_format": "General"
+          }
+        },
+        "row_6": {
+          "A": {
+            "value": "王五",
+            "coordinate": "A6",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": 26,
+            "coordinate": "B6",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "C": {
+            "value": "产品部",
+            "coordinate": "C6",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "D": {
+            "value": "产品经理",
+            "coordinate": "D6",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "E": {
+            "value": 18000,
+            "coordinate": "E6",
+            "data_type": "int",
+            "number_format": "General"
+          }
+        },
+        "row_7": {
+          "A": {
+            "value": "赵六",
+            "coordinate": "A7",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": 30,
+            "coordinate": "B7",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "C": {
+            "value": "销售部",
+            "coordinate": "C7",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "D": {
+            "value": "销售总监",
+            "coordinate": "D7",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "E": {
+            "value": 22000,
+            "coordinate": "E7",
+            "data_type": "int",
+            "number_format": "General"
+          }
+        },
+        "row_8": {
+          "A": {
+            "value": "钱七",
+            "coordinate": "A8",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": 25,
+            "coordinate": "B8",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "C": {
+            "value": "技术部",
+            "coordinate": "C8",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "D": {
+            "value": "初级工程师",
+            "coordinate": "D8",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "E": {
+            "value": 10000,
+            "coordinate": "E8",
+            "data_type": "int",
+            "number_format": "General"
+          }
+        },
+        "row_10": {
+          "A": {
+            "value": "平均年龄",
+            "coordinate": "A10",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": {
+              "formula": "=AVERAGE(B4:B8)",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "B10",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        },
+        "row_11": {
+          "A": {
+            "value": "平均薪资",
+            "coordinate": "A11",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": {
+              "formula": "=AVERAGE(E4:E8)",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "B11",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        },
+        "row_12": {
+          "A": {
+            "value": "最高薪资",
+            "coordinate": "A12",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": {
+              "formula": "=MAX(E4:E8)",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "B12",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        }
+      },
+      "merged_cells": {
+        "1_1": {
+          "value": "公司员工信息统计",
+          "is_merged": true,
+          "main_cell": "1_1",
+          "merge_range": "A1:E1",
+          "row_span": 1,
+          "col_span": 5
+        },
+        "1_2": {
+          "value": "公司员工信息统计",
+          "is_merged": true,
+          "main_cell": "1_1",
+          "merge_range": "A1:E1",
+          "row_span": 1,
+          "col_span": 5
+        },
+        "1_3": {
+          "value": "公司员工信息统计",
+          "is_merged": true,
+          "main_cell": "1_1",
+          "merge_range": "A1:E1",
+          "row_span": 1,
+          "col_span": 5
+        },
+        "1_4": {
+          "value": "公司员工信息统计",
+          "is_merged": true,
+          "main_cell": "1_1",
+          "merge_range": "A1:E1",
+          "row_span": 1,
+          "col_span": 5
+        },
+        "1_5": {
+          "value": "公司员工信息统计",
+          "is_merged": true,
+          "main_cell": "1_1",
+          "merge_range": "A1:E1",
+          "row_span": 1,
+          "col_span": 5
+        },
+        "2_1": {
+          "value": "基本信息",
+          "is_merged": true,
+          "main_cell": "2_1",
+          "merge_range": "A2:B2",
+          "row_span": 1,
+          "col_span": 2
+        },
+        "2_2": {
+          "value": "基本信息",
+          "is_merged": true,
+          "main_cell": "2_1",
+          "merge_range": "A2:B2",
+          "row_span": 1,
+          "col_span": 2
+        },
+        "2_3": {
+          "value": "职位信息",
+          "is_merged": true,
+          "main_cell": "2_3",
+          "merge_range": "C2:D2",
+          "row_span": 1,
+          "col_span": 2
+        },
+        "2_4": {
+          "value": "职位信息",
+          "is_merged": true,
+          "main_cell": "2_3",
+          "merge_range": "C2:D2",
+          "row_span": 1,
+          "col_span": 2
+        }
+      },
+      "metadata": {
+        "has_formulas": true,
+        "has_merged_cells": true,
+        "total_cells": 60,
+        "non_empty_cells": 46
+      }
+    },
+    "财务报表": {
+      "worksheet_name": "财务报表",
+      "dimensions": {
+        "max_row": 6,
+        "max_column": 5
+      },
+      "data": {
+        "row_1": {
+          "A": {
+            "value": "第三季度财务汇总",
+            "coordinate": "A1",
+            "data_type": "str",
+            "is_merged": true,
+            "main_cell": "1_1",
+            "merge_range": "A1:D1",
+            "row_span": 1,
+            "col_span": 4,
+            "number_format": "General"
+          },
+          "B": {
+            "value": "第三季度财务汇总",
+            "coordinate": "B1",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "1_1",
+            "merge_range": "A1:D1",
+            "row_span": 1,
+            "col_span": 4,
+            "number_format": "General"
+          },
+          "C": {
+            "value": "第三季度财务汇总",
+            "coordinate": "C1",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "1_1",
+            "merge_range": "A1:D1",
+            "row_span": 1,
+            "col_span": 4,
+            "number_format": "General"
+          },
+          "D": {
+            "value": "第三季度财务汇总",
+            "coordinate": "D1",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "1_1",
+            "merge_range": "A1:D1",
+            "row_span": 1,
+            "col_span": 4,
+            "number_format": "General"
+          }
+        },
+        "row_2": {
+          "B": {
+            "value": "7月",
+            "coordinate": "B2",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "C": {
+            "value": "8月",
+            "coordinate": "C2",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "D": {
+            "value": "9月",
+            "coordinate": "D2",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "E": {
+            "value": "合计",
+            "coordinate": "E2",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        },
+        "row_3": {
+          "A": {
+            "value": "收入",
+            "coordinate": "A3",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": 1000000,
+            "coordinate": "B3",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "C": {
+            "value": 1200000,
+            "coordinate": "C3",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "D": {
+            "value": 1100000,
+            "coordinate": "D3",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "E": {
+            "value": {
+              "formula": "=SUM(B3:D3)",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "E3",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        },
+        "row_4": {
+          "A": {
+            "value": "成本",
+            "coordinate": "A4",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": 600000,
+            "coordinate": "B4",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "C": {
+            "value": 700000,
+            "coordinate": "C4",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "D": {
+            "value": 650000,
+            "coordinate": "D4",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "E": {
+            "value": {
+              "formula": "=SUM(B4:D4)",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "E4",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        },
+        "row_5": {
+          "A": {
+            "value": "毛利润",
+            "coordinate": "A5",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": {
+              "formula": "=B3-B4",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "B5",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "C": {
+            "value": {
+              "formula": "=C3-C4",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "C5",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "D": {
+            "value": {
+              "formula": "=D3-D4",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "D5",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "E": {
+            "value": {
+              "formula": "=SUM(B5:D5)",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "E5",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        },
+        "row_6": {
+          "A": {
+            "value": "净利润",
+            "coordinate": "A6",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": {
+              "formula": "=B5*0.8",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "B6",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "C": {
+            "value": {
+              "formula": "=C5*0.8",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "C6",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "D": {
+            "value": {
+              "formula": "=D5*0.8",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "D6",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "E": {
+            "value": {
+              "formula": "=SUM(B6:D6)",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "E6",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        }
+      },
+      "merged_cells": {
+        "1_1": {
+          "value": "第三季度财务汇总",
+          "is_merged": true,
+          "main_cell": "1_1",
+          "merge_range": "A1:D1",
+          "row_span": 1,
+          "col_span": 4
+        },
+        "1_2": {
+          "value": "第三季度财务汇总",
+          "is_merged": true,
+          "main_cell": "1_1",
+          "merge_range": "A1:D1",
+          "row_span": 1,
+          "col_span": 4
+        },
+        "1_3": {
+          "value": "第三季度财务汇总",
+          "is_merged": true,
+          "main_cell": "1_1",
+          "merge_range": "A1:D1",
+          "row_span": 1,
+          "col_span": 4
+        },
+        "1_4": {
+          "value": "第三季度财务汇总",
+          "is_merged": true,
+          "main_cell": "1_1",
+          "merge_range": "A1:D1",
+          "row_span": 1,
+          "col_span": 4
+        }
+      },
+      "metadata": {
+        "has_formulas": true,
+        "has_merged_cells": true,
+        "total_cells": 30,
+        "non_empty_cells": 28
+      }
+    }
+  }
+}

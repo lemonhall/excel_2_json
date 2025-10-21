@@ -1,0 +1,238 @@
+{
+  "file_info": {
+    "filename": "example_complex.xlsx",
+    "conversion_time": "2025-10-22T00:34:19.900379",
+    "total_sheets": 3
+  },
+  "sheets": {
+    "销售数据": [
+      {
+        "2024年销售业绩报告": {
+          "value": "销售数据",
+          "is_merged": true,
+          "coordinate": "F2"
+        }
+      },
+      {
+        "2024年销售业绩报告": {
+          "value": "增长率",
+          "is_merged": false,
+          "coordinate": "F3"
+        }
+      },
+      {
+        "2024年销售业绩报告": {
+          "value": {
+            "formula": "=E4/100000",
+            "calculated_value": null,
+            "is_formula": true
+          },
+          "is_merged": false,
+          "coordinate": "F4"
+        }
+      },
+      {
+        "2024年销售业绩报告": {
+          "value": {
+            "formula": "=E5/100000",
+            "calculated_value": null,
+            "is_formula": true
+          },
+          "is_merged": false,
+          "coordinate": "F5"
+        }
+      },
+      {
+        "2024年销售业绩报告": {
+          "value": {
+            "formula": "=E6/100000",
+            "calculated_value": null,
+            "is_formula": true
+          },
+          "is_merged": false,
+          "coordinate": "F6"
+        }
+      },
+      {
+        "2024年销售业绩报告": {
+          "value": {
+            "formula": "=E7/100000",
+            "calculated_value": null,
+            "is_formula": true
+          },
+          "is_merged": false,
+          "coordinate": "F7"
+        }
+      },
+      {
+        "2024年销售业绩报告": {
+          "value": {
+            "formula": "=AVERAGE(F4:F7)",
+            "calculated_value": null,
+            "is_formula": true
+          },
+          "is_merged": false,
+          "coordinate": "F8"
+        }
+      }
+    ],
+    "员工信息": [
+      {
+        "公司员工信息统计": {
+          "value": "薪资",
+          "is_merged": false,
+          "coordinate": "E2"
+        }
+      },
+      {
+        "公司员工信息统计": {
+          "value": "月薪",
+          "is_merged": false,
+          "coordinate": "E3"
+        }
+      },
+      {
+        "公司员工信息统计": {
+          "value": 15000,
+          "is_merged": false,
+          "coordinate": "E4"
+        }
+      },
+      {
+        "公司员工信息统计": {
+          "value": 25000,
+          "is_merged": false,
+          "coordinate": "E5"
+        }
+      },
+      {
+        "公司员工信息统计": {
+          "value": 18000,
+          "is_merged": false,
+          "coordinate": "E6"
+        }
+      },
+      {
+        "公司员工信息统计": {
+          "value": 22000,
+          "is_merged": false,
+          "coordinate": "E7"
+        }
+      },
+      {
+        "公司员工信息统计": {
+          "value": 10000,
+          "is_merged": false,
+          "coordinate": "E8"
+        }
+      },
+      {
+        "公司员工信息统计": {
+          "value": null,
+          "is_merged": false,
+          "coordinate": "E10"
+        }
+      },
+      {
+        "公司员工信息统计": {
+          "value": null,
+          "is_merged": false,
+          "coordinate": "E11"
+        }
+      },
+      {
+        "公司员工信息统计": {
+          "value": null,
+          "is_merged": false,
+          "coordinate": "E12"
+        }
+      }
+    ],
+    "财务报表": [
+      {
+        "第三季度财务汇总": {
+          "value": "9月",
+          "is_merged": false,
+          "coordinate": "D2"
+        },
+        "Column_5": {
+          "value": "合计",
+          "is_merged": false,
+          "coordinate": "E2"
+        }
+      },
+      {
+        "第三季度财务汇总": {
+          "value": 1100000,
+          "is_merged": false,
+          "coordinate": "D3"
+        },
+        "Column_5": {
+          "value": {
+            "formula": "=SUM(B3:D3)",
+            "calculated_value": null,
+            "is_formula": true
+          },
+          "is_merged": false,
+          "coordinate": "E3"
+        }
+      },
+      {
+        "第三季度财务汇总": {
+          "value": 650000,
+          "is_merged": false,
+          "coordinate": "D4"
+        },
+        "Column_5": {
+          "value": {
+            "formula": "=SUM(B4:D4)",
+            "calculated_value": null,
+            "is_formula": true
+          },
+          "is_merged": false,
+          "coordinate": "E4"
+        }
+      },
+      {
+        "第三季度财务汇总": {
+          "value": {
+            "formula": "=D3-D4",
+            "calculated_value": null,
+            "is_formula": true
+          },
+          "is_merged": false,
+          "coordinate": "D5"
+        },
+        "Column_5": {
+          "value": {
+            "formula": "=SUM(B5:D5)",
+            "calculated_value": null,
+            "is_formula": true
+          },
+          "is_merged": false,
+          "coordinate": "E5"
+        }
+      },
+      {
+        "第三季度财务汇总": {
+          "value": {
+            "formula": "=D5*0.8",
+            "calculated_value": null,
+            "is_formula": true
+          },
+          "is_merged": false,
+          "coordinate": "D6"
+        },
+        "Column_5": {
+          "value": {
+            "formula": "=SUM(B6:D6)",
+            "calculated_value": null,
+            "is_formula": true
+          },
+          "is_merged": false,
+          "coordinate": "E6"
+        }
+      }
+    ]
+  }
+}

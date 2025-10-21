@@ -1,0 +1,252 @@
+{
+  "file_info": {
+    "filename": "test_data.xlsx",
+    "conversion_time": "2025-10-22T00:36:05.340250",
+    "total_sheets": 1
+  },
+  "sheets": {
+    "测试数据": {
+      "worksheet_name": "测试数据",
+      "dimensions": {
+        "max_row": 7,
+        "max_column": 4
+      },
+      "data": {
+        "row_1": {
+          "A": {
+            "value": "姓名",
+            "coordinate": "A1",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": "年龄",
+            "coordinate": "B1",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "C": {
+            "value": "城市",
+            "coordinate": "C1",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "D": {
+            "value": "薪资",
+            "coordinate": "D1",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        },
+        "row_2": {
+          "A": {
+            "value": "张三",
+            "coordinate": "A2",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": 25,
+            "coordinate": "B2",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "C": {
+            "value": "北京",
+            "coordinate": "C2",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "D": {
+            "value": 8000,
+            "coordinate": "D2",
+            "data_type": "int",
+            "number_format": "General"
+          }
+        },
+        "row_3": {
+          "A": {
+            "value": "李四",
+            "coordinate": "A3",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": 30,
+            "coordinate": "B3",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "C": {
+            "value": "上海",
+            "coordinate": "C3",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "D": {
+            "value": 12000,
+            "coordinate": "D3",
+            "data_type": "int",
+            "number_format": "General"
+          }
+        },
+        "row_4": {
+          "A": {
+            "value": "王五",
+            "coordinate": "A4",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": 28,
+            "coordinate": "B4",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "C": {
+            "value": "深圳",
+            "coordinate": "C4",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "D": {
+            "value": 15000,
+            "coordinate": "D4",
+            "data_type": "int",
+            "number_format": "General"
+          }
+        },
+        "row_5": {
+          "A": {
+            "value": "赵六",
+            "coordinate": "A5",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "B": {
+            "value": 35,
+            "coordinate": "B5",
+            "data_type": "int",
+            "number_format": "General"
+          },
+          "C": {
+            "value": "广州",
+            "coordinate": "C5",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "D": {
+            "value": 18000,
+            "coordinate": "D5",
+            "data_type": "int",
+            "number_format": "General"
+          }
+        },
+        "row_6": {
+          "A": {
+            "value": "平均薪资",
+            "coordinate": "A6",
+            "data_type": "str",
+            "number_format": "General"
+          },
+          "D": {
+            "value": {
+              "formula": "=AVERAGE(D2:D5)",
+              "calculated_value": null,
+              "is_formula": true
+            },
+            "coordinate": "D6",
+            "data_type": "str",
+            "number_format": "General"
+          }
+        },
+        "row_7": {
+          "A": {
+            "value": "员工信息汇总表",
+            "coordinate": "A7",
+            "data_type": "str",
+            "is_merged": true,
+            "main_cell": "7_1",
+            "merge_range": "A7:D7",
+            "row_span": 1,
+            "col_span": 4,
+            "number_format": "General"
+          },
+          "B": {
+            "value": "员工信息汇总表",
+            "coordinate": "B7",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "7_1",
+            "merge_range": "A7:D7",
+            "row_span": 1,
+            "col_span": 4,
+            "number_format": "General"
+          },
+          "C": {
+            "value": "员工信息汇总表",
+            "coordinate": "C7",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "7_1",
+            "merge_range": "A7:D7",
+            "row_span": 1,
+            "col_span": 4,
+            "number_format": "General"
+          },
+          "D": {
+            "value": "员工信息汇总表",
+            "coordinate": "D7",
+            "data_type": "NoneType",
+            "is_merged": true,
+            "main_cell": "7_1",
+            "merge_range": "A7:D7",
+            "row_span": 1,
+            "col_span": 4,
+            "number_format": "General"
+          }
+        }
+      },
+      "merged_cells": {
+        "7_1": {
+          "value": "员工信息汇总表",
+          "is_merged": true,
+          "main_cell": "7_1",
+          "merge_range": "A7:D7",
+          "row_span": 1,
+          "col_span": 4
+        },
+        "7_2": {
+          "value": "员工信息汇总表",
+          "is_merged": true,
+          "main_cell": "7_1",
+          "merge_range": "A7:D7",
+          "row_span": 1,
+          "col_span": 4
+        },
+        "7_3": {
+          "value": "员工信息汇总表",
+          "is_merged": true,
+          "main_cell": "7_1",
+          "merge_range": "A7:D7",
+          "row_span": 1,
+          "col_span": 4
+        },
+        "7_4": {
+          "value": "员工信息汇总表",
+          "is_merged": true,
+          "main_cell": "7_1",
+          "merge_range": "A7:D7",
+          "row_span": 1,
+          "col_span": 4
+        }
+      },
+      "metadata": {
+        "has_formulas": true,
+        "has_merged_cells": true,
+        "total_cells": 28,
+        "non_empty_cells": 26
+      }
+    }
+  }
+}
